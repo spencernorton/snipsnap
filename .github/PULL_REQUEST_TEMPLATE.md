@@ -10,7 +10,7 @@
 
 ## Checklist
 
-- [ ] Configured with `-DENABLE_GNOME_SHELL_BRIDGE=ON -DSNIPSNAP_WARNINGS_AS_ERRORS=ON` and the build is warning-free; `ctest` passes ([recipe](https://github.com/spencercnorton/snipsnap/blob/main/CONTRIBUTING.md#working-on-the-code))
+- [ ] Configured with `-DENABLE_GNOME_SHELL_BRIDGE=ON -DSNIPSNAP_WARNINGS_AS_ERRORS=ON` and the build is warning-free; `ctest` passes ([recipe](https://github.com/spencernorton/snipsnap/blob/main/CONTRIBUTING.md#working-on-the-code))
 - [ ] The Python checks (`tests/*_test.py`) and the extension's `npm test` pass
 - [ ] If the change touches `contrib/gnome-shell-extension/`, `src/core/shellbridge*` or `src/widgets/capture/`, a real GNOME Wayland session was exercised; headless tests do not cover the compositor path
 - [ ] A change to the handshake wire format lands on both sides — `handoff-protocol.js` and `src/core/shellbridgeprotocol.cpp` — with tests on both
@@ -21,8 +21,7 @@
 - [ ] Docs updated if behaviour changed: `README.md`, `docs/`, `data/man/man1/snipsnap.1` for CLI flags or environment variables, and `contrib/gnome-shell-extension/README.md` for the bridge
 
 <!--
-How this lands: this repository is a release mirror. A maintainer reviews the
-pull request here, applies accepted changes to the development tree, and the
-change ships in the next tagged release — the pull request is then closed
-with a reference to that release. See CONTRIBUTING.md.
+How this lands: a maintainer reviews the pull request here; once CI passes
+it is squash-merged into `main` and ships in the next tagged release. See
+CONTRIBUTING.md.
 -->

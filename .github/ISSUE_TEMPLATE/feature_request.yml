@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Before writing this up, check `snipsnap --help` and the settings window (`snipsnap config`) — the option may already exist — and read the "Out of scope" list in [CONTRIBUTING.md](https://github.com/spencercnorton/snipsnap/blob/main/CONTRIBUTING.md#out-of-scope): SnipSnap will not grow an uploader, an update checker or telemetry. Float half-formed ideas in [Discussions](https://github.com/spencercnorton/snipsnap/discussions) first. Remove anything private (usernames in paths, hostnames, screenshots of a real desktop) from anything you paste.
+        Before writing this up, check `snipsnap --help` and the settings window (`snipsnap config`) — the option may already exist — and read the "Out of scope" list in [CONTRIBUTING.md](https://github.com/spencernorton/snipsnap/blob/main/CONTRIBUTING.md#out-of-scope): SnipSnap will not grow an uploader, an update checker or telemetry. Float half-formed ideas in [Discussions](https://github.com/spencernorton/snipsnap/discussions) first. Remove anything private (usernames in paths, hostnames, screenshots of a real desktop) from anything you paste.
   - type: textarea
     id: problem
     attributes:
