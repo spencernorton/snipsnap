@@ -14,7 +14,7 @@ extension compatibility.
 
 For a manual GitHub install, use v2.0.4 or newer: these Debian packages are
 built and install-tested on Ubuntu 26.04. Download the `.deb`, `source.tar.gz`
-and `SHA256SUMS.txt` from the same [release](https://github.com/spencercnorton/snipsnap/releases)
+and `SHA256SUMS.txt` from the same [release](https://github.com/spencernorton/snipsnap/releases)
 into an empty directory, then verify all downloaded bytes before installation:
 
 ```bash
@@ -29,7 +29,7 @@ reference. GitHub installs are versioned manual updates; the signed APT feed
 publishes on its own schedule. Use the APT route for managed upgrades:
 
 ```bash
-curl -fsSL https://apt.globalentry.systems/setup.sh -o /tmp/norvitech-apt-setup.sh
+curl -fsSL https://apt.norvitech.com/setup.sh -o /tmp/norvitech-apt-setup.sh
 # Read the downloaded repository setup script before running it.
 less /tmp/norvitech-apt-setup.sh
 sudo sh /tmp/norvitech-apt-setup.sh

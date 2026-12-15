@@ -227,6 +227,7 @@ every upstream author and licence is recorded in [NOTICE](NOTICE) and
 
 <p align="center">
   <a href="https://github.com/spencernorton/helios">Helios</a> ·
+  <a href="https://github.com/spencernorton/apsis-messenger">Apsis Messenger</a> ·
   <a href="https://github.com/spencernorton/DH-Waypoint">DH-Waypoint</a> ·
   <a href="https://github.com/spencernorton/armiger">Armiger</a> ·
   <a href="https://github.com/spencernorton/arrmes">Arrmes</a> ·
@@ -238,5 +239,7 @@ every upstream author and licence is recorded in [NOTICE](NOTICE) and
   <a href="https://github.com/spencernorton/norvi-os">NorviOS</a> ·
   <a href="https://github.com/spencernorton/indigo">Indigo</a> ·
   <a href="https://github.com/spencernorton/roadtrack">Road Track</a> ·
+  <a href="https://github.com/spencernorton/nighthawk-omada-shim">Nighthawk Omada Shim</a> ·
+  <a href="https://github.com/spencernorton/netgear-rs700s-firmware">Netgear RS700S Firmware</a> ·
   <a href="https://norvitech.com">norvitech.com</a>
 </p>
